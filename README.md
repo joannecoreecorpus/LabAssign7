@@ -11,6 +11,19 @@ Benefits include the "Standard Savings Account" plus access to "GCash transfer".
 The UpSave account offers the highest interest rate of 4.0%.
 Benefits include the "Standard Savings Account" plus "with Insurance".
 
-Develop a decorator pattern approach that will implement the given UML diagram:
+**Description of the following methods:**
+1. **showAccountType()** - Either returns "Savings Account", "GSave" or "UpSave"
+2. **getInterestRate()** - Either returns 1% for Savings Account; 2.5% for GSave; 4.0% 
+3. **getBalance()** - Returns the balance of the account set.
+4. **showBenefits()** - Either returns "Standard Savings Account" for Savings Account;
+		                  - benefits offered by savings account + "GSave Transfer";
+                      - benefits offered by savings account + "With Insurance"
+5. **computeBalanceWithInterest()** - returns new balance by computing the balance plus the interest depending on the interest rate.
+6. **showInfo()** - Returns details of account number, account name, and balance.
 
 # UML Diagram:
+Develop a decorator pattern approach that will implement the given UML diagram:
+
+<img width="1040" height="685" alt="image" src="https://github.com/user-attachments/assets/61812b76-e4aa-4007-8a4d-7baef2b3bcac" />
+
+# Output
