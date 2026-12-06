@@ -27,3 +27,4 @@ Develop a decorator pattern approach that will implement the given UML diagram:
 <img width="1040" height="685" alt="image" src="https://github.com/user-attachments/assets/61812b76-e4aa-4007-8a4d-7baef2b3bcac" />
 
 # Output
+<img width="387" height="407" alt="image" src="https://github.com/user-attachments/assets/16523fbd-b39e-421c-954b-2f0e593da0a4" />
